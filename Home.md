@@ -6,4 +6,4 @@ Welcome to the World Happiness Explorer wiki!
 
 - [Development Plan](https://github.com/marena2004/World-Happiness-Explorer/wiki/Development-Plan)
 
-- How to Install
+- [How to Install](https://github.com/marena2004/World-Happiness-Explorer/wiki/How-to-Install)

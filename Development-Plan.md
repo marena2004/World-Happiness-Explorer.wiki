@@ -1,14 +1,3 @@
-### Week1 [8 APR. - 14 APR.]
-- project proposal approval
-
-### Week2 [15 APR. - 21 APR.]
-- create UML
-- working on UI application
-
-### Week3 [22 APR. - 28 APR.]
-- working on UI application
-
-
 | Week                                       | Major Work                                  | Milestone
 |--------------------------------------------|---------------------------------------------|---------------------------------------------|
 | 1 | Design core classes in the application and create a UML class diagram of the design.Implement and test a python module to read data and create data structures.Implement a GUI that shows a table of important attributes from the data.| UML class diagram of the design, with a link on the Home page in wiki.  App runs and shows CVD data in a GUI table.|
